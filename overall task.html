@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overall css task</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        padding: 0;
+        background-image: url(/images/c35697f194bfef96551cc58821f10df7.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        /* position: fixed; */
+    }
+    .navigation {
+        display: flex;
+        list-style-type: none;
+        overflow: hidden; 
+        margin-right: 0px;
+        padding: 25px;
+        position: fixed;
+    }
+    .mycar{
+        display: flex;
+        text-decoration: none;
+        color: black;
+        margin-left: 1000px;
+    }
+     .mycar:hover{
+     background-color:gray; 
+          transform: scale(1.4);
+    }
+    .store{
+        
+        display: flex;
+        text-decoration: none;
+        color: black;
+        margin-left: 60px;
+    }
+    .store:hover{
+     background-color:gray; 
+          transform: scale(1.4);
+    }
+    .gallery{
+        display: flex;
+        text-decoration: none;
+        color: black;
+        margin-left: 50px;
+    }
+     .gallery:hover{
+     background-color:gray; 
+          transform: scale(1.4);
+    }
+     img{
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        margin-top: 0px;
+    } 
+    .cir{
+        width: 35px;
+        height: 35px;
+        background-color: white;
+        border-radius: 50%;
+        margin-top: -9px;
+        margin-left: 70px;
+    }
+    .text{
+        position: absolute;
+        font-size: 45px;
+        color:white;
+        right: 100px;
+        top: 200px;
+        animation: colorChange 4s linear infinite;
+    }
+         .text { --c1: #DF8453; --c2: #3D8DAE; --c3: #0f0e0e; }
+    @keyframes colorChange {
+      0%, 32% { color: var(--c1); }
+      33%, 65% { color: var(--c2); }
+      66%, 99% { color: var(--c3); }
+      100% { color: var(--c1); }
+    }
+    .text:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .text2{
+        position: absolute;
+        color: white;
+        right: 90px;
+        top: 290px;
+        font-size: 25px;
+         animation: colorChange 4s linear infinite;
+    }
+         .text2 { --c1: #DF8453; --c2: #3D8DAE; --c3: #0f0e0e; }
+    @keyframes colorChange {
+      0%, 32% { color: var(--c1); }
+      33%, 65% { color: var(--c2); }
+      66%, 99% { color: var(--c3); }
+      100% { color: var(--c1); }
+    }
+    
+    .text2:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .text3{
+        position: absolute;
+        color: white;
+        right: 225px;
+        top: 580px;
+        font-size: 25px;
+        font-size: 20px;
+    }
+    .text4{
+        position: absolute;
+        color: white;
+        right: 145px;
+        top: 580px;
+        font-size: 25px;
+        font-size: 45px;
+         text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    animation: glow 1.5s infinite alternate;
+}
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    }
+    100% {
+        text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 40px #00d4ff, 0 0 80px #00d4ff, 0 0 160px #00d4ff;
+    }
+    }
+    .text4:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .text5{
+         position: absolute;
+        /* color: white; */
+        left: 115px;
+        top: 545px;
+        font-size: 25px;
+       display: inline-block;
+       animation: flip 4s infinite;
+  animation-delay: calc(.5s * var(--i));
+}
+/* @keyframes flip {
+  0%, 80% { transform: rotateY(360deg); }
+} */
+.text5:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .text6{
+        position: absolute;
+        color: white;
+        left: 90px;
+        top: 80px;
+        font-size: 25px;
+        background-color: red;
+        animation: flip 4s infinite;
+  animation-delay: calc(.5s * var(--i));
+}
+@keyframes flip {
+  0%, 80% { transform: rotateY(360deg); }
+}
+    
+    .text6:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .text7{
+        position: absolute;
+        font-size: 230px;
+        top: -10px;
+        left: 70px;
+         background-image: linear-gradient(
+        -225deg,
+        #151516 0%,
+        #49494c 29%,
+        #705d64 67%,
+        #ddddd3 100%
+      );
+      background-size: 200% auto;
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+      animation: textclip 2s linear infinite;
+    }
+
+    @keyframes textclip {
+      to {
+        background-position: 200% center;
+      }
+    }
+    .text8{
+        position: absolute;
+        font-size: 18px;
+        rotate: 90deg;
+        top: 230px;
+        left: -40px;
+       
+         animation: wave 3s infinite;
+      animation-delay: calc(0.1s * var(--i));
+    }
+
+    @keyframes wave {
+      0%, 40%, 100% { transform: translatex(0); }
+      20% { transform: translatex(-20px); } 
+     } 
+    
+    .line1{
+        width: 220px;
+        height: 8px;
+        /* background-color: black; */
+        position: absolute;
+        right: 70px;
+        top: 335px;
+        background: linear-gradient(
+            to right,rgb(83, 169, 227) 70%,rgb(61, 60, 60) 50%
+        );
+    
+    }
+    .line2{
+        width: 220px;
+        height: 8px;
+        /* background-color: black; */
+        position: absolute;
+        right: 70px;
+        top: 392px;
+        background: linear-gradient(
+            to right,rgb(83, 169, 227) 85%,rgb(61, 60, 60) 50%
+        );
+    }
+    .line3{
+        width: 220px;
+        height: 8px;
+        /* background-color: black; */
+        position: absolute;
+        right: 70px;
+        top: 449px;
+        background: linear-gradient(
+            to right,rgb(83, 169, 227) 70%,rgb(61, 60, 60) 50%
+        );
+    }
+    .line4{
+        width: 220px;
+        height: 8px;
+        /* background-color: black; */
+        position: absolute;
+        right: 70px;
+        top: 510px;
+        background: linear-gradient(
+            to right,rgb(83, 169, 227) 50%,rgb(61, 60, 60) 50%
+        );
+    }
+    .line5{
+        /* width: 170px; */
+        background-color: black;
+        position: absolute;
+        right: 140px;
+        top: 660px;
+        color: white;
+        font-size: 15px;
+    
+    }
+    .imgcar{
+        width: 900px;
+        height: 1000px;
+        position:absolute;
+        top: -75px;
+        left: 300px;
+        position: fixed;
+    
+    }
+    .imgcar:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    
+    .line6{
+        width: 1100px;
+        height: 4px;
+        /* background-color: black; */
+        position: absolute;
+        left: 110px;
+        top: 590px;
+        background: linear-gradient(
+            to right,rgb(220, 48, 48) 10%,rgb(151, 147, 147) 50%
+        );
+
+    }
+    .box1{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+        position: absolute;
+        height: 120px;
+        width: 300px;
+        top: 12px;
+        background-color: white;
+    }
+     .box2{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+       background-color:white;
+       position: absolute;
+       height: 120px;
+       width: 300px;
+       left: 250px;
+       top: 12px;
+    }
+    .box3{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+       background-color:white;
+       position: absolute;
+       height: 120px;
+       width: 300px;
+       left: 500px;
+       top: 10px;  
+    }
+    .box4{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+       background-color:white;
+       position: absolute;
+       height: 120px;
+       width: 300px;
+       left: 750px;
+       top: 10px; 
+    }
+    .media1{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+        height: 110px;
+       width: 280px;
+       position: absolute;
+        top: 15px;
+        left: 8px;
+    }
+    .media1:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+     .media2{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+        height: 110px;
+       width: 280px;
+       position: absolute;
+        top: 15px;
+        left: 258px; 
+
+    }
+    .media2:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .media3:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .media4:hover{
+          transform: scale(1.1);
+        /* box-shadow: 0 8px 20px black; */
+         transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+     .media3{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+        height: 110px;
+       width: 280px;
+       position: absolute;
+        top: 14px;
+        left: 507px; 
+
+    }
+     .media4{
+        clip-path:polygon(25% 0%,100% 0%,75% 100%,0% 100%);
+        height: 110px;
+       width: 280px;
+       position: absolute;
+        top: 14px;
+        left: 758px; 
+    }
+</style>
+<body>
+    <ul class="navigation">
+    <li><a class="mycar" href="#MY CARS">MY CARS</a></li>   
+    <li><a class="store" href="#STORE">STORE</a></li> 
+    <li><a class="gallery" href="#Gallery">GALLERY</a></li>
+    <li class="cir">
+        <img src="/images/flower 2.jpg">
+    </li>
+</ul>
+    <!-- <div> -->
+        <h1 class="text">BMW M3</h1>
+        <h1 class="text2">SPEED<br><br>
+            ACCELERATION<br><br>
+            GRIP<br><br>
+            BREAKING<br><br>
+        </h1>
+        <h1 class="text3">PRICE</h1>
+        <h1 class="text4">$78,000</h1>
+        <h1 class="text5">MEDIA</h1>
+        <h1 class="text6">DRIFT</h1>
+        <h1 class="text7">DRIFT</h1>
+        <h1 class="text8">SCENE  SELECTION</h1>
+    <!-- </div> -->
+    <div>
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+        <div class="line4"></div>
+        <div class="line5">VIP CAR COLLETION</div>
+        <img class="imgcar" src="/images/carrrrr1.png">
+        <div class="line6">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+        <iframe class="media1"src="https://www.youtube.com/embed/JCs7nvoxmeQ" ></iframe>
+         <iframe class="media2"src="https://www.youtube.com/embed/XyfjjhqNdSU"></iframe>
+          <iframe class="media3"src="https://www.youtube.com/embed/sziKNSNTTXs" ></iframe>
+           <iframe class="media4"src="https://www.youtube.com/embed/VnHH_AepIOI"></iframe>
+    </div>
+</body>
+</html>
